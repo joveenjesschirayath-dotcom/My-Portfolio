@@ -27,3 +27,26 @@ body {
 .new {
     background-color: chocolate;
 }
+
+button:hover {
+    color: brown;
+
+}
+
+.new {
+    background-color: blueviolet;
+}
+
+.container {
+    background-color: powderblue;
+    border: 5px solid black;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.demo {
+    background-color: pink;
+    height: 200px;
+    width: 200px;
+    border: 5px solid black;
+}
