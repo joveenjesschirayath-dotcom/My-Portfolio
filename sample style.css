@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+}
+
+.test {
+    background-color: aquamarine;
+    height: 300px;
+    width: 500px;
+    color: darkred;
+    padding: 30px;
+    margin-left: 30px;
+    margin-top: 50px;
+    border: 10px solid black;
+    font-family: fantasy;
+    font-size: large;
+
+}
+
+.main {
+    background-color: lightblue;
+}
+
+.type {
+    background-color: red;
+}
+
+.new {
+    background-color: chocolate;
+}
